@@ -1,0 +1,31 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+}
+
+header {
+    background: #1e293b;
+    padding: 20px;
+    text-align: center;
+}
+
+section {
+    padding: 20px;
+    border-bottom: 1px solid gray;
+}
+
+h2 {
+    color: #38bdf8;
+}
+
+img {
+    border-radius: 50%;
+    margin: 10px 0;
+}
+
+a {
+    color: #38bdf8;
+    text-decoration: none;
+}
